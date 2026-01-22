@@ -49,6 +49,5 @@ The module hooks into FoundryVTT's notification system on client ready and:
 - **System Compatibility**: Universal (works with any game system)
 
 ---
-
-*Made with ❤️ for the FoundryVTT community*
-
+## License
+This module is licensed under the [MIT License](LICENSE).
